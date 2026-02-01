@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مجاميع</title>
+    <link rel="stylesheet" href="styeil.CSS">
+</head>
+
+<body>
+    <button id="themeToggle" class="theme-toggle">🌙</button>
+    <div class="logo-container">
+        <img src="imeg/IMG_20250207_140251~2.jpg" class="logo-image">
+        <div class="logo-text">جو كودنج للبرمجيات</div>
+    </div>
+    <div class="crud">
+
+        <div class="head">
+            <h2>crud</h2>
+            <p>نظام اداره المنتجات </p><br><h4>تحت اشراف المهندس يوسف ناصر</h4>
+            
+        </div>
+
+
+
+
+        <div class="inputs">
+            <input placeholder="العنوان " type="text" id="title">
+            <div class="price">
+                <input onkeyup="getTotal()" type="number" id="price" placeholder="السعر">
+                <input onkeyup="getTotal()"  type="number" id="taxes" placeholder="الضرائب">
+                <input onkeyup="getTotal()"  type="number" id="ads" placeholder="الإعلانات">
+                <input onkeyup="getTotal()"  type="number" id="discount" placeholder="الخصم">
+                <small id="total"></small>
+
+
+            </div>
+            <input placeholder="// العدد" type="number" id="count" min="1">
+            <input placeholder="الفئه/القسم " type="text" id="category">
+            <button id="submit">انشاء</button>
+        </div>
+
+
+
+
+        <div class="ouputs">
+
+            <div class="serchBloc">
+                <input type="text" id="serch" placeholder="بحث">
+
+                <div class="btnSearch">
+                    <button id="searchTitle">بحث بالعنوان</button>
+                    <button id="searchTCategory">بحث بالسعر</button>
+                </div>
+                <div id="deleteAll">
+
+                </div>
+                
+
+                <table>
+                    <tr>
+                        <th>المعرف</th>
+                        <th>العنوان</th>
+                        <th>السعر</th>
+                        <th>الضرائب</th>
+                        <th>الإعلانات</th>
+                        <th>الخصم</th>
+                        <th>المجموع</th>
+                        <th>الفئه</th>
+                        <th>تحديث</th>
+                        <th>حذف</th>
+                    </tr>
+
+                    <tbody id="tbody">
+                        <!---->
+
+                  
+
+
+                    </tbody>
+
+                </table>
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+
+    </div>
+    <!-- supervisor (add after <body>) -->
+<div class="supervisor">
+  <svg width="260" height="70" viewBox="0 0 260 70" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <path id="arcPath" d="M10,50 A120,60 0 0,1 250,50" />
+    </defs>
+    <text fill="#fff" font-size="14" font-family="inherit">
+      <textPath href="#arcPath" startOffset="0">تحت اشراف المهندس يوسف ناصر</textPath>
+    </text>
+  </svg>
+</div>
+    <script src="andex.JS"></script>
+</body>
+
+</html>
